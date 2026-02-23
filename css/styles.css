@@ -1,0 +1,162 @@
+body {
+    width: 1200px;
+    max-width: 100%;
+    margin:20px;
+    background-color: #F2F2F2;
+    font-family: Arial, Helvetica, "sans-serif";
+    font-size: 1em;
+    line-height: 1.4em;
+}
+
+a {
+    color: #b3679b;
+}
+
+h1, h2, h3 {
+    font-weight:bold;
+    margin: 10px, 0;
+}
+
+h1 {
+    font-size: 2em;;
+}
+h2 {
+    text-align: center;
+    font-size: 1.4em;;
+}
+
+h3 {
+    font-size: 1.2em;;
+}
+
+.container {
+    margin: auto;
+    padding: 20px;
+    display: flow-root;
+}
+
+header {
+    position: sticky;
+    top: 0;
+    background-color: #F2F2F2;
+    z-index: 10;
+    height: 110px;
+}
+
+header img {
+    float: left;
+    margin-left: 75px;
+    width:250px;
+}
+
+.clearFloat {
+    clear: both;
+}
+
+nav ul {
+    float: right;
+    list-style-type: none;
+    margin-right: 75px;
+}
+
+nav li {
+    display: inline-block;
+    margin: 0 20px;
+}
+
+nav a {
+    color: black;
+}
+
+nav a:hover {
+    color: #e6a563;
+}
+
+.hero {
+    height: auto;
+    background-color: #FFCF83;
+    margin-bottom: 50px;
+}
+
+.hero .container {
+    display:inline-block;
+    width:600px;
+    margin: 50px 0 25px 75px;
+}
+
+.hero img {
+    float: right;
+    margin: 50px 100px 25px 0;
+}
+
+.button {
+    color: #fff;
+    text-decoration: none;
+    background-color: #222e50;
+    border-radius: 10px;
+    padding: 12px 20px;
+}
+
+.button:hover {
+    color: #222e50;
+    border: 3px solid #222e50;
+    background-color: rgba(255,255,255,0);
+}
+
+.features-container .feature-block{
+    display: inline-block;
+}
+
+.feature-block {
+    width: 315px;
+    padding: 20px;
+    margin: 20px;
+    text-align: center;
+    background-color: #fff;
+}
+
+.testimonials {
+    background-color: #222e50;
+    color: #fff;
+    padding: 10px;
+    margin: 20px;
+    text-align: center;
+}
+
+.testimonials .testimonial-block{
+    display: inline-block;
+    
+}
+.testimonial-block {
+    width: 300px;
+    margin: 20px;
+    color: #000;
+    background-color: #fff;
+}
+
+.team-container{
+    text-align: center;
+    margin: 30px 0;
+}
+
+.team-container .team-block{
+    display: inline-block;
+    vertical-align: top;
+}
+.team-block{
+    width: 210px;
+}
+
+footer {
+    background-color: #D9D9D9;
+    text-align: center;
+    padding: 30px 0 10px 0;
+}
+
+footer div img{
+    width: 35px;
+}
+
+footer a {
+    text-decoration: none;
+}
